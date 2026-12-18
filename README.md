@@ -2,6 +2,7 @@
 
 **Status:** Concept / prototype design. No public users yet.
 **Builder:** Anna Chang — independent technology program leader 
+
 **Context:** Proposed Embedded Fellowship project with BASAibu (Indonesia), Mozilla Foundation Fellowship 2027–28.
 
 ## Problem
